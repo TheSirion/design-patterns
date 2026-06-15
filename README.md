@@ -23,6 +23,7 @@ python3 estruturais/decorator.py
 python3 estruturais/proxy.py
 python3 estruturais/composite.py
 python3 estruturais/bridge.py
+python3 estruturais/flyweight.py
 python3 comportamentais/strategy.py
 python3 comportamentais/observer.py
 python3 comportamentais/command.py
@@ -31,6 +32,9 @@ python3 comportamentais/template_method.py
 python3 comportamentais/chain_of_responsibility.py
 python3 comportamentais/iterator.py
 python3 comportamentais/mediator.py
+python3 comportamentais/memento.py
+python3 comportamentais/interpreter.py
+python3 comportamentais/visitor.py
 ```
 
 Depois de rodar, abra o arquivo correspondente e leia de cima para baixo. Cada exemplo tem uma explicação no início, comentários nos pontos principais e uma demonstração no bloco `if __name__ == "__main__":`.
@@ -58,6 +62,7 @@ Padrões estruturais ajudam a compor classes e objetos em estruturas mais flexí
 - **Proxy**: controla o acesso a outro objeto.
 - **Composite**: trata objetos individuais e grupos de objetos de forma uniforme.
 - **Bridge**: separa uma abstração da implementação usada por ela.
+- **Flyweight**: compartilha estado comum entre muitos objetos para economizar memoria.
 
 ### Comportamentais
 
@@ -71,6 +76,9 @@ Padrões comportamentais organizam comunicação, responsabilidades e algoritmos
 - **Chain of Responsibility**: passa uma solicitação por uma cadeia de possíveis tratadores.
 - **Iterator**: percorre uma coleção sem expor sua estrutura interna.
 - **Mediator**: centraliza a comunicação entre componentes relacionados.
+- **Memento**: salva snapshots de estado para restauracao posterior.
+- **Interpreter**: representa regras e expressoes como objetos interpretaveis.
+- **Visitor**: adiciona novas operacoes sobre uma estrutura sem alterar suas classes.
 
 ## Dica de leitura
 
